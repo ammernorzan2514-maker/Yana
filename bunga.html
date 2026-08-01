@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Yana</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Italiana&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Fail CSS -->
+    <link rel="stylesheet" href="bunga.css">
+</head>
+
+<body>
+
+    <div class="petal-field" id="petalField"></div>
+
+    <div class="stage">
+
+        <!-- SCREEN 1: WELCOME -->
+        <div class="screen active" id="screen-welcome">
+            <div class="eyebrow">For someone extra special</div>
+            <h1>Welcome,<span class="name">Yana</span></h1>
+            <p class="sub">I have a little question for you... shall we begin?</p>
+            <button class="btn" id="startBtn">Begin</button>
+        </div>
+
+        <!-- SCREEN 2: QUESTION -->
+        <div class="screen" id="screen-question">
+            <div class="question-wrap">
+                <div class="heart-icon">💗</div>
+                <h1 style="font-size:clamp(2rem,7vw,3rem)">Do you<span class="name"
+                        style="font-size:clamp(2.6rem,9vw,4rem)">love me?</span></h1>
+                <div class="choice-row" id="choiceRow">
+                    <button class="choice-btn" id="yesBtn">Yes</button>
+                    <button class="choice-btn" id="noBtn">No</button>
+                </div>
+                <div class="hint" id="hint">Please don't press No... 🥺</div>
+            </div>
+        </div>
+
+        <!-- SCREEN 3: CELEBRATION -->
+        <div class="screen" id="screen-celebrate">
+            <div class="celebrate">
+                <div class="garden" id="garden"></div>
+
+                <!-- Glassmorphism Card -->
+                <div class="celebrate-content">
+                    <div class="eyebrow">Yay!!</div>
+                    <div class="final-title">I love you so much too, Yana 💐</div>
+                    <div class="gf-day-banner"><span class="emoji">🎀</span><span class="txt">Happy National Girlfriend
+                            Day</span><span class="emoji">🎀</span></div>
+                    <p class="final-sub">Thank you for saying yes ✨<br>These flowers are for you, today and every single
+                        day.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="mark">crafted with love</footer>
+
+    <!-- ELEMEN AUDIO -->
+    <audio id="myAudio" src="lagu.mp3" preload="auto" loop></audio>
+
+    <!-- Fail JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
